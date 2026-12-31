@@ -1,6 +1,3 @@
-/* 程式來源：同學蔡孟廷（F115112130）的 repository，程式內容未修改
- * https://github.com/f115112130/zynq-hw1-axigpio-interrupt/blob/main/src/main.c */
-/*
  * HW1：AXI GPIO 按鈕中斷 + AXI Timer 中斷（bare-metal，未包裝自製 IP）
  *
  * 硬體（Vivado Block Design）
