@@ -17,7 +17,6 @@
 | [`docs/block_design.png`](docs/block_design.png) | Block Design 截圖 |
 | [`docs/demo.mp4`](docs/demo.mp4) | 實作影片 |
 
-程式來源：`src/main.c` 採用同學蔡孟廷的版本（[zynq-hw1-axigpio-interrupt](https://github.com/f115112130/zynq-hw1-axigpio-interrupt)）。
 
 ## 作業要求與做法
 
