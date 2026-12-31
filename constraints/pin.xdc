@@ -1,4 +1,4 @@
-# HW1 腳位（AXI GPIO 版，外部 port 由 Block Design 產生）
+# HW2 腳位（AXI GPIO 版，外部 port 由 Block Design 產生）
 # LED0-LED7
 set_property -dict {PACKAGE_PIN T22 IOSTANDARD LVCMOS33} [get_ports {leds_8bits_tri_o[0]}]
 set_property -dict {PACKAGE_PIN T21 IOSTANDARD LVCMOS33} [get_ports {leds_8bits_tri_o[1]}]
