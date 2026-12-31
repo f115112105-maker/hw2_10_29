@@ -1,4 +1,4 @@
- * HW1：AXI GPIO 按鈕中斷 + AXI Timer 中斷（bare-metal，未包裝自製 IP）
+ /* HW2：AXI GPIO 按鈕中斷 + AXI Timer 中斷（bare-metal，未包裝自製 IP）
  *
  * 硬體（Vivado Block Design）
  *   axi_gpio_0 : LED x8 輸出        0x41200000
